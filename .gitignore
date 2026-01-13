@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+
+signLanguage-Dataset-15-WithStillImages.npy
+images
+uploads
+myenv
+

@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="heading">American Sign Language Recognizer</h2>
+<p style="color:#555;">Live camera gesture recognition</p>
+
+<div class="video-section">
+    <img id="video" />
+</div>
+
+<div class="controls">
+    <button class="btn btn-success start-btn">Start Camera</button>
+    <button class="btn btn-danger stop-btn">Stop Camera</button>
+    <button class="btn btn-primary predict-btn">Predict</button>
+</div>
+
+<h3 id="result">Prediction: </h3>
+
+{% endblock %}
